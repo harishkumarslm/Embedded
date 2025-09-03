@@ -1,0 +1,8 @@
+Question: What configurations need to be matched when transferring data between two UART interfaces (UART1 and UART2) to ensure reliable communication?
+
+Answer: To ensure reliable data transfer between UART1 and UART2, the following configurations must be matched:
+Baud Rate: Both UARTs must use the same baud rate, such as 9600 or 115200 bits per second (bps).
+Data Bits: Typically set to 8 bits for both UARTs.
+Parity: Must be the same, either none, even, or odd.
+Stop Bits: Set to the same number, either 1 or 2.
+Flow Control: If supported by the hardware, enable the same flow control settings (e.g., hardware flow control with RTS/CTS or software flow control with XON/XOFF) on both UARTs.
